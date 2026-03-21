@@ -1,3 +1,5 @@
+import Image from "next/image";
+
 export default function HomeLanding() {
   return (
     <>
@@ -8,9 +10,11 @@ export default function HomeLanding() {
         data-purpose="hero-banner"
       >
         {/* Background image */}
-        <img
+        <Image
+          width={1000}
+          height={1000}
           alt="Enfants et éducateurs souriants"
-          className="absolute inset-0 w-full h-full object-cover"
+          className="absolute inset-0 w-full h-full  object-cover"
           src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPBxL42cXbHSOJ9RY3-u8UV9sorDtKtR-6Q6_PjQjCi4rNxhNZ5yDLPv3DtGtjabGCXY6BRLhfetBhSxBkISoqvI6polCEc9YpblpsNZ2PgACaUojsa2OSkMBCzx1L8-YpkOQsLSyk8ENZcQwlTlMyWlRLR1kZz3CT4TM3pQ8gDkApCChvx3OniwieUjQXVSYdC-9pqMV9VLPRddZmwMMMrGnoXVsPN8Ylzx_q-mKMcyC4SIKccG4cPq73YhY8DlBNhucQV-Qg7K4"
         />
         <div className="absolute inset-0 hero-overlay" />
@@ -77,7 +81,9 @@ export default function HomeLanding() {
             {/* Visual Elements */}
             <div className="lg:w-1/2 grid grid-cols-2 gap-4">
               <div className="space-y-4">
-                <img
+                <Image
+                  width={1000}
+                  height={1000}
                   alt="Nos activités"
                   className="rounded-custom shadow-xl w-full object-cover h-64"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGHir4O1dRP92CjAAhQwl6D8uQUwYuowYi0jhc9yuTUN6pMpuDqPv1I7ZyCX2QQhLv4L7ZtzNZpcVQUZcDyJpHVlOI96xT459zUEWQsdyO1vL-LBtQjaeLbgNshsGD7iaofu1yZMXW8RVdiGFfcJaEJWf4amY631vv86rIs7pqzELCFLcgul6XV_uc_hhrnzqcKNZigFhQ1UtBtj5zGejttAbDXkwt3M0nQxOIpEf_oVXUGFL-aJOnKcN-KMCDHvu78GbTbOwCmZc"
@@ -92,7 +98,9 @@ export default function HomeLanding() {
                   <span className="block text-4xl font-bold">15+</span>
                   <span className="text-sm font-semibold">Années d&apos;action</span>
                 </div>
-                <img
+                <Image
+                  width={1000}
+                  height={1000}
                   alt="Éducation"
                   className="rounded-custom shadow-xl w-full object-cover h-64"
                   src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAw-iXRA4Gz2pqiNpK4Yswie2sMm3oko-Li4uqcbHJSsekJOpY0c5HHZE6cFkHUCzvcagUtxrNQ5AQfTPlZQ0BG-4l73GN2h-A5PXTtEB7tfniwcZZlGRfmRNyGZNl4HPC-Q3mWQaO80KyNJfC_EXZ0_kYr2sApCHOm6w9sif3GHM3lDFt4PsepKqYC9dWqLQNfVLyqfeESclrgAvWytgoEDc2QqdxkQCr46syhKR2rTsytnG0VxmQK9HTS3yrmismhsfcRXvO5yY"
@@ -148,17 +156,23 @@ export default function HomeLanding() {
             Galerie
           </h2>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
-            <img
+            <Image
+              width={1000}
+              height={1000}
               alt="Galerie 1"
               className="rounded-custom shadow-xl w-full object-cover h-72"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAGHir4O1dRP92CjAAhQwl6D8uQUwYuowYi0jhc9yuTUN6pMpuDqPv1I7ZyCX2QQhLv4L7ZtzNZpcVQUZcDyJpHVlOI96xT459zUEWQsdyO1vL-LBtQjaeLbgNshsGD7iaofu1yZMXW8RVdiGFfcJaEJWf4amY631vv86rIs7pqzELCFLcgul6XV_uc_hhrnzqcKNZigFhQ1UtBtj5zGejttAbDXkwt3M0nQxOIpEf_oVXUGFL-aJOnKcN-KMCDHvu78GbTbOwCmZc"
             />
-            <img
+            <Image
+              width={1000}
+              height={1000}
               alt="Galerie 2"
               className="rounded-custom shadow-xl w-full object-cover h-72"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuCAw-iXRA4Gz2pqiNpK4Yswie2sMm3oko-Li4uqcbHJSsekJOpY0c5HHZE6cFkHUCzvcagUtxrNQ5AQfTPlZQ0BG-4l73GN2h-A5PXTtEB7tfniwcZZlGRfmRNyGZNl4HPC-Q3mWQaO80KyNJfC_EXZ0_kYr2sApCHOm6w9sif3GHM3lDFt4PsepKqYC9dWqLQNfVLyqfeESclrgAvWytgoEDc2QqdxkQCr46syhKR2rTsytnG0VxmQK9HTS3yrmismhsfcRXvO5yY"
             />
-            <img
+            <Image
+              width={1000}
+              height={1000}
               alt="Galerie 3"
               className="rounded-custom shadow-xl w-full object-cover h-72"
               src="https://lh3.googleusercontent.com/aida-public/AB6AXuAPBxL42cXbHSOJ9RY3-u8UV9sorDtKtR-6Q6_PjQjCi4rNxhNZ5yDLPv3DtGtjabGCXY6BRLhfetBhSxBkISoqvI6polCEc9YpblpsNZ2PgACaUojsa2OSkMBCzx1L8-YpkOQsLSyk8ENZcQwlTlMyWlRLR1kZz3CT4TM3pQ8gDkApCChvx3OniwieUjQXVSYdC-9pqMV9VLPRddZmwMMMrGnoXVsPN8Ylzx_q-mKMcyC4SIKccG4cPq73YhY8DlBNhucQV-Qg7K4"

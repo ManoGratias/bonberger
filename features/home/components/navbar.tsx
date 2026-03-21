@@ -14,7 +14,7 @@ const NavbarComponent = () => {
 
   // Mapping des hrefs vers les IDs de sections
   const sectionMap: Record<string, string> = {
-    "/": "accueil",
+    "/": "Accueil",
     "/A-propos": "A propos",
     "/Nos-actions": "Nos actions",
     "/galerie": "Galerie",
